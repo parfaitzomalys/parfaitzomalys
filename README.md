@@ -47,7 +47,7 @@
 </div>
 
 <p align="center">
- ${\textsf{\color{#11d1a9}𝚌𝚊𝚕𝚕 𝚖𝚎 Sal!}}$
+ ${\textsf{\color{#11d1a9}𝚌𝚊𝚕𝚕 𝚖𝚎 Seiji!}}$
 </p>
 
 <p align="center">
