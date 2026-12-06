@@ -65,7 +65,7 @@
 
 <p align="center">
 <img width="120" alt="image-faa7-gradientmap pro" src="https://github.com/user-attachments/assets/066899e4-b20b-411c-a3c7-29207754132e" />
- <img width="110" alt="image-cb54-gradientmap pro" src="https://github.com/user-attachments/assets/c14dae34-7f9a-4fea-b570-155b81bbd1ed" />
+<img width="110" alt="image" src="https://github.com/user-attachments/assets/5b117daa-0c8d-4654-850b-a56a8ecbc641" />
 </p>
 
 <div align="center">
