@@ -55,6 +55,7 @@
 
 
 <p align="center">
+ <img width="120" alt="pony-town-jabber wonger, f_o- voidsharin-trot-hearts-blush-blinking-padded-toy419-10x" src="https://github.com/user-attachments/assets/add7b7aa-290f-44db-bd99-515d06529e0e" />
 <img width="120" alt="pony-town-sona, jabber&#39;s sweetheart ♡-trot-blinking-padded-10x" src="https://github.com/user-attachments/assets/a3403aaf-38e5-4401-b2b1-7fdb1dba7718" />
 </p>
 
