@@ -55,7 +55,7 @@
 
 
 <p align="center">
-<img width="490" alt="pony-town-sona, jabber&#39;s sweetheart ♡-trot-blinking-padded-10x" src="https://github.com/user-attachments/assets/a3403aaf-38e5-4401-b2b1-7fdb1dba7718" />
+<img width="120" alt="pony-town-sona, jabber&#39;s sweetheart ♡-trot-blinking-padded-10x" src="https://github.com/user-attachments/assets/a3403aaf-38e5-4401-b2b1-7fdb1dba7718" />
 </p>
 
 <div align="center">
