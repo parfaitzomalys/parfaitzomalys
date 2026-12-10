@@ -63,5 +63,5 @@
 <details>
 <summary>  &nbsp;&nbsp;my children! </summary><br>
 <img width="120" alt="pony-town-remlin #mythirdchild-boop-blinking-padded-ponyplush-10x" src="https://github.com/user-attachments/assets/7a642e27-a3a4-449d-b5f0-0914f71a232e" />
-<img width="120" alt="pony-town-guita #awwmydaughter🥹-boop-blinking-padded-10x" src="https://github.com/user-attachments/assets/3814969b-1f15-40e5-9c9e-6e317a8f3cbd" />
+<img width="130" alt="pony-town-guita #awwmydaughter🥹-boop-blinking-padded-10x" src="https://github.com/user-attachments/assets/3814969b-1f15-40e5-9c9e-6e317a8f3cbd" />
 </details>
