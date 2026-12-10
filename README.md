@@ -24,19 +24,7 @@
 ✦
 [Alter's.github](https://github.com/latinwoe)
 
-<div align="center">
-<details>
-<summary>  &nbsp;&nbsp;my sweetheart </summary><br>
-✦
-<img width="99" alt="image" src="https://github.com/user-attachments/assets/c8978001-bda6-4910-b447-4e22b5c70033" />
-<img width="99" alt="image" src="https://github.com/user-attachments/assets/8ba82e5d-3591-458f-b052-e00acc2504e0" />
-<img width="99" alt="image" src="https://github.com/user-attachments/assets/e9092036-a8b1-46cd-80e2-3609ca425eaa" />
-<img width="99" alt="image" src="https://github.com/user-attachments/assets/92d56a6c-0266-482f-9fe0-6e067b828e51" />
-<img width="99" alt="image" src="https://github.com/user-attachments/assets/4a0a4d6f-cb2e-49cb-a306-3b551eb36edc" />
-<img width="99" alt="image" src="https://github.com/user-attachments/assets/eea271bc-ba49-4b1d-993c-08492e72342f" />
-<img width="99" alt="image" src="https://github.com/user-attachments/assets/09793afb-f428-45ce-bff9-2161dc28f583" />
-✦
-</details>
+
  
 
 
