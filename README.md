@@ -6,7 +6,7 @@
   
 [𝒶t̶a̶](https://jabbersonlypoison.atabook.org/)
  ͜◞࿐
-[𝓈t̶r̶w̶](https://jabbersonlypoison.straw.page)
+[𝓈t̶r̶w̶](https://rudosbrec.straw.page)
 </div>
 
 <p align="center">
