@@ -4,9 +4,9 @@
 
 <div align="center">
   
-[Atabook](https://jabbersonlypoison.atabook.org/)
+[ata](https://jabbersonlypoison.atabook.org/)
 ✦
-[Strawpage](https://jabbersonlypoison.straw.page)
+[strwpge](https://jabbersonlypoison.straw.page)
 </div>
 
 <p align="center">
