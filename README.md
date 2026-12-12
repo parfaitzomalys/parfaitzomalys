@@ -26,5 +26,8 @@
 </details>
 
 <p align="center">
+ ${\textsf{\color{#ecd0cb}rudo fictkin}}$
+</p>
+<p align="center">
 <img width="120" alt="image" src="https://github.com/user-attachments/assets/28022917-c2f5-48ff-97aa-0e6bf9d094c5" />
 </p>
