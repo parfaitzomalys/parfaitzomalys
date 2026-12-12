@@ -26,7 +26,7 @@
 </details>
 
 <p align="center">
- ${\textsf{\color{#ecd0cb}𝓇u̶d̶o̶ ̶h̶𝓋𝓎 ̶𝒻𝒾𝒸t̶k̶i̶n̶}}$
+ ${\textsf{\color{#ecd0cb}𝓇u̶d̶o̶   ̶h̶𝓋𝓎 ̶   𝒻𝒾𝒸t̶k̶i̶n̶}}$
 </p>
 <p align="center">
 <img width="120" alt="image" src="https://github.com/user-attachments/assets/28022917-c2f5-48ff-97aa-0e6bf9d094c5" />
