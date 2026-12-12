@@ -5,7 +5,7 @@
 <div align="center">
   
 [𝒶t̶a̶](https://jabbersonlypoison.atabook.org/)
-✦
+ ͜◞࿐
 [𝓈t̶r̶w̶](https://jabbersonlypoison.straw.page)
 </div>
 
