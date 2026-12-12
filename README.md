@@ -4,10 +4,14 @@
 
 <div align="center">
   
-[ata](https://jabbersonlypoison.atabook.org/)
+[𝒶t̶a̶](https://jabbersonlypoison.atabook.org/)
 ✦
-[strw](https://jabbersonlypoison.straw.page)
+[𝓈t̶r̶w̶](https://jabbersonlypoison.straw.page)
 </div>
+
+<p align="center">
+<img width="250" height="141" alt="tumblr_8de459668cbff844e28c19653365cf9d_e5975155_250" src="https://github.com/user-attachments/assets/18f2fa76-6637-408f-adce-82f5ec971a68" />
+</p>
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
@@ -23,5 +27,4 @@
 
 <p align="center">
 <img width="120" alt="image" src="https://github.com/user-attachments/assets/28022917-c2f5-48ff-97aa-0e6bf9d094c5" />
-<img width="60" alt="6ae9b737-a922-45ad-b9f3-826b7d01f5b7_removalai_preview" src="https://github.com/user-attachments/assets/d9469999-06b8-4910-ba47-e3c45c8771d2" />
 </p>
