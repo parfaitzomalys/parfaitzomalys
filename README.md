@@ -6,7 +6,7 @@
   
 [ata](https://jabbersonlypoison.atabook.org/)
 ✦
-[strwpge](https://jabbersonlypoison.straw.page)
+[strw](https://jabbersonlypoison.straw.page)
 </div>
 
 <p align="center">
