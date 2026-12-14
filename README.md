@@ -22,7 +22,7 @@
 <div align="center">
 <details>
 <summary> &nbsp;&nbsp;lay out credits </summary><br>
-┣̶▇̶═̶─̶ ̶⦂̶ ̶ ̶l̶1̶t̶t̶l̶3̶-̶4̶x̶3̶l̶ ̶j̶a̶b̶b̶e̶r̶ ̶l̶a̶y̶o̶u̶t̶ ̶o̶n̶ ̶a̶t̶a̶ ̶,̶ ̶o̶n̶ ̶t̶u̶m̶b̶l̶r̶ ̶|̶ ̶​̶ ̶a̶b̶u̶d̶a̶s̶i̶m̶a̶ ̶r̶u̶d̶o̶ ̶l̶a̶y̶o̶u̶t̶ ̶,̶ ̶o̶n̶ ̶t̶u̶m̶b̶l̶r̶ ̶|̶
+┣̶▇̶═̶─̶ ̶⦂̶ ̶ ̶p̲r̲i̲e̲a̲s̲t̲f̲u̲l̲ ̶j̶a̶b̶b̶e̶r̶ ̶l̶a̶y̶o̶u̶t̶ ̶o̶n̶ ̶a̶t̶a̶ ̶,̶ ̶o̶n̶ ̶t̶u̶m̶b̶l̶r̶ ̶|̶ ̶​̶ ̶a̶b̶u̶d̶a̶s̶i̶m̶a̶ ̶r̶u̶d̶o̶ ̶l̶a̶y̶o̶u̶t̶ ̶,̶ ̶o̶n̶ ̶t̶u̶m̶b̶l̶r̶ ̶|̶
 </details>
 
 <p align="center">
