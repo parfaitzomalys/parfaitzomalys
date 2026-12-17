@@ -35,3 +35,14 @@
 <img width="120" alt="image" src="https://github.com/user-attachments/assets/28022917-c2f5-48ff-97aa-0e6bf9d094c5" />
 <img width="120" alt="image" src="https://github.com/user-attachments/assets/da572665-f12c-4cff-b714-4d25123003d7" />
 </p>
+
+<details>
+<summary> &nbsp;&nbsp;lay out credits </summary><br>
+<p align="center">
+ ${\textsf{\color{#ecd0cb}aww so cute}}$
+</p>
+<p align="center">
+<img width="210" alt="image" src="https://github.com/user-attachments/assets/be4833a7-f5db-4d61-8874-092eaeda1d1f" />
+</p>
+
+</details>
