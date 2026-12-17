@@ -37,9 +37,9 @@
 </p>
 
 <details>
-<summary> &nbsp;&nbsp;lay out credits </summary><br>
+<summary> &nbsp;&nbsp;aww so cute </summary><br>
 <p align="center">
- ${\textsf{\color{#ecd0cb}aww so cute}}$
+ ${\textsf{\color{#ecd0cb}by haru}}$
 </p>
 <p align="center">
 <img width="210" alt="image" src="https://github.com/user-attachments/assets/be4833a7-f5db-4d61-8874-092eaeda1d1f" />
